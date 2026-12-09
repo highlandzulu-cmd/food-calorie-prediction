@@ -1,0 +1,11 @@
+{
+  "test_images": 940,
+  "accuracy": 0.8297872340425532,
+  "top3_accuracy": 0.9297872340425531,
+  "macro_precision": 0.8352885909145034,
+  "macro_recall": 0.8309453072462171,
+  "macro_f1": 0.8278344847298913,
+  "weighted_precision": 0.837424965975435,
+  "weighted_recall": 0.8297872340425532,
+  "weighted_f1": 0.8287481470172984
+}

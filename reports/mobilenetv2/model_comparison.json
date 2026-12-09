@@ -1,0 +1,16 @@
+[
+  {
+    "model": "BaselineANN_MLP",
+    "params": 6428436,
+    "test_accuracy": 0.11382978409528732
+  },
+  {
+    "model": "ScratchCNN",
+    "params": 461268,
+    "test_accuracy": 0.4819149076938629
+  },
+  {
+    "model": "FoodCNN_MobileNetV2 (transfer learning)",
+    "test_accuracy": 0.8297872340425532
+  }
+]

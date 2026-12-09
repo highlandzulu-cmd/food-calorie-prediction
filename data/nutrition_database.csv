@@ -1,0 +1,21 @@
+food,display_name,kcal_per_100g,serving_desc,serving_g,protein_g_100g,carbs_g_100g,fat_g_100g
+burger,Burger,254,1 burger,150,13.0,29.0,10.0
+butter_naan,Butter Naan,310,1 naan,90,8.5,48.0,9.5
+chai,Masala Chai,55,1 cup,150,1.8,8.0,1.8
+chapati,Chapati,297,1 chapati,40,9.8,46.0,7.5
+chole_bhature,Chole Bhature,290,1 plate (2 bhature + chole),300,7.5,35.0,13.5
+dal_makhani,Dal Makhani,140,1 bowl,200,5.5,14.0,7.0
+dhokla,Dhokla,160,2 pieces,100,6.0,26.0,4.0
+fried_rice,Fried Rice,163,1 plate,250,4.0,24.0,5.5
+idli,Idli,130,2 idlis,100,4.0,27.0,0.5
+jalebi,Jalebi,380,2 pieces,60,2.0,60.0,15.0
+kaathi_rolls,Kathi Roll,220,1 roll,180,9.0,25.0,9.5
+kadai_paneer,Kadai Paneer,210,1 bowl,200,9.5,7.5,16.0
+kulfi,Kulfi,230,1 stick,70,5.5,25.0,12.0
+masala_dosa,Masala Dosa,190,1 dosa,180,4.0,28.0,7.0
+momos,Momos,170,6 pieces,150,7.0,24.0,5.0
+paani_puri,Pani Puri,190,6 puris,120,3.5,30.0,6.5
+pakode,Pakode,320,5 pieces,100,8.0,30.0,19.0
+pav_bhaji,Pav Bhaji,200,1 plate (2 pav + bhaji),300,5.0,28.0,8.0
+pizza,Pizza,266,1 slice,107,11.0,33.0,10.0
+samosa,Samosa,310,1 samosa,90,5.0,32.0,18.0

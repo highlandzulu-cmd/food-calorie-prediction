@@ -1,0 +1,30 @@
+Test images: 940
+Accuracy: 0.8298
+Top-3 accuracy: 0.9298
+
+               precision    recall  f1-score   support
+
+       burger      0.906     0.923     0.914        52
+  butter_naan      0.784     0.755     0.769        53
+         chai      0.885     0.947     0.915        57
+      chapati      0.747     0.836     0.789        67
+chole_bhature      0.913     0.792     0.848        53
+  dal_makhani      0.902     0.673     0.771        55
+       dhokla      0.787     0.906     0.842        53
+   fried_rice      0.854     0.932     0.891        44
+         idli      0.761     0.761     0.761        46
+       jalebi      0.970     0.842     0.901        38
+ kaathi_rolls      0.740     0.841     0.787        44
+ kadai_paneer      0.781     0.926     0.847        54
+        kulfi      0.730     0.675     0.701        40
+  masala_dosa      0.768     0.915     0.835        47
+        momos      0.913     0.857     0.884        49
+   paani_puri      0.708     0.944     0.810        18
+       pakode      0.867     0.830     0.848        47
+    pav_bhaji      0.906     0.690     0.784        42
+        pizza      0.846     0.892     0.868        37
+       samosa      0.938     0.682     0.789        44
+
+     accuracy                          0.830       940
+    macro avg      0.835     0.831     0.828       940
+ weighted avg      0.837     0.830     0.829       940
